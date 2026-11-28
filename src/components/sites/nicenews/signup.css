@@ -1,0 +1,265 @@
+html:has(.nn-signup) {
+  font-size: 125%;
+}
+
+.nn-signup {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: #f5f4f1;
+  color: #1e293b;
+  font-family: var(--font-inter), "Inter", sans-serif;
+}
+
+.nn-signup a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.nn-topbar {
+  height: 3px;
+  background: #ffb600;
+}
+
+.nn-header {
+  box-sizing: border-box;
+  height: 71px;
+  background: #ffffff;
+  border-bottom: 1px solid #9d9d9d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nn-logo {
+  display: block;
+  width: 140px;
+  height: auto;
+}
+
+.nn-main {
+  flex: 1;
+  padding: 33px 0 48px;
+}
+
+.nn-row {
+  display: flex;
+  align-items: center;
+  gap: 100px;
+  width: min(825px, 100%);
+  margin: 0 auto;
+}
+
+.nn-copy,
+.nn-phone {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+.nn-mark {
+  display: block;
+  width: 35px;
+  height: auto;
+  margin: 0 0 25px;
+}
+
+.nn-title {
+  margin: 0;
+  padding: 0 0 10px;
+  font-family: var(--font-newsreader), "Newsreader", serif;
+  font-size: 52px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: #1e293b;
+}
+
+.nn-lede {
+  margin: 0 0 30px;
+  font-family: var(--font-inter), "Inter", sans-serif;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 30px;
+  color: #1e293b;
+}
+
+.nn-terms {
+  margin: 27px 0 30px;
+  padding: 10px 0 0;
+  border-top: 1px solid #9d9d9d;
+  font-family: var(--font-inter), "Inter", sans-serif;
+  font-size: 10px;
+  font-weight: 400;
+  line-height: 12px;
+  color: #1e293b;
+}
+
+.nn-terms a {
+  text-decoration: underline;
+  text-underline-offset: 1px;
+}
+
+.nn-continue {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-inter), "Inter", sans-serif;
+  font-size: 0.8rem;
+  font-weight: 500;
+  line-height: 19.2px;
+  color: #1e293b;
+}
+
+.nn-continue img {
+  display: block;
+  width: 34px;
+  height: 11px;
+}
+
+.nn-phone {
+  border-radius: 100px;
+  box-shadow: 0 4px 44px rgb(0 0 0 / 25%);
+}
+
+.nn-phone img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.nn-form {
+  display: block;
+}
+
+.nn-form-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 8px;
+}
+
+.nn-form-panel[hidden],
+.nn-form [hidden] {
+  display: none;
+}
+
+.nn-form-row {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 0;
+}
+
+.nn-input {
+  box-sizing: border-box;
+  height: 43px;
+  min-width: 0;
+  border: 1px solid #232323;
+  border-radius: 0;
+  background: #f9fafb;
+  padding: 0 10px;
+  color: #666666;
+  font-family: var(--font-inter), "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  line-height: 1.35;
+  outline: none;
+}
+
+.nn-input::placeholder {
+  color: #9d9d9d;
+  font-weight: 600;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+}
+
+.nn-input.input-error {
+  border-color: #ef4444;
+}
+
+.nn-submit {
+  box-sizing: border-box;
+  height: 43px;
+  border: 1px solid #232323;
+  border-radius: 0;
+  background: #232323;
+  color: #ffb600;
+  cursor: pointer;
+  padding: 0 24px;
+  font-family: var(--font-inter), "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  line-height: 1.2;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.nn-submit:hover,
+.nn-submit:focus-visible {
+  background: #ffb600;
+  color: #232323;
+}
+
+.nn-error,
+.nn-success {
+  margin: 0;
+  font-family: var(--font-inter), "Inter", sans-serif;
+  text-align: left;
+}
+
+.nn-error {
+  color: #ef4444;
+  font-size: 12px;
+  line-height: 1.35;
+}
+
+.nn-success {
+  color: #232323;
+  font-size: 16px;
+  line-height: 1.35;
+}
+
+@media (max-width: 1024px) {
+  .nn-mark {
+    display: none;
+  }
+
+  .nn-row {
+    width: 100%;
+    padding: 0 20px;
+    box-sizing: border-box;
+  }
+}
+
+@media (max-width: 921px) {
+  html:has(.nn-signup) {
+    font-size: 114%;
+  }
+}
+
+@media (max-width: 767px) {
+  .nn-phone {
+    display: none;
+  }
+
+  .nn-title {
+    padding-bottom: 20px;
+    font-size: 38px;
+  }
+
+  .nn-lede {
+    margin-bottom: 10px;
+    padding-bottom: 30px;
+    font-size: 18px;
+  }
+
+  .nn-terms {
+    margin: 0 0 20px;
+  }
+}
+
+@media (max-width: 544px) {
+  html:has(.nn-signup) {
+    font-size: 125%;
+  }
+}
